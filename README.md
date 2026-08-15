@@ -13,7 +13,7 @@ Building on the TypeScript developer experience (DX) offered by ALM, I’m creat
 
 [![Join the chat at  gitter][gitter-image]][gitter-url]
 
-> This project is powered by GitHub 🌟s ^ go ahead and [star it please](https://github.com/alm-tools/alm/stargazers).
+> This project is powered by GitHub 🌟s ^ go ahead and [star it please](https://github.com/Unity-Billal-mesloub/alm/stargazers).
 
 [![Build Status][travis-image]][travis-url]
 [![NPM version][npm-image]][npm-url]
@@ -90,27 +90,10 @@ But since its good to show a list so in no particular order and incomplete list:
 * [x] File Tree
 * [x] On screen hints around current options (e.g. tree view)
 * [x] Snippets
-* [ ] [Add the feature you liked the most 🌹](https://github.com/alm-tools/alm/pulls)
+* [ ] [Add the feature you liked the most 🌹](https://github.com/Unity-Billal-mesloub/alm/pulls)
 
 And of course my favorite:
-
-* [x] Code blaster
-
-![](https://raw.githubusercontent.com/alm-tools/alm-tools.github.io/master/screens/blaster.gif)
 
 ## Contributing
 A key motivation for this project is to educate the community about creating great TypeScript tools. So we would love to help you understand how the project works. [Checkout the developer / contributor docs][contributing].
 
-## License
-
-MIT
-
-[docs]: https://alm-tools.gitbooks.io/alm/content/
-[contributing]: https://alm-tools.gitbooks.io/alm/content/contributing/
-[cover]: https://raw.githubusercontent.com/alm-tools/alm-tools.github.io/master/screens/cover_small.png
-[npm-image]: https://img.shields.io/npm/v/alm.svg?style=flat
-[npm-url]: https://npmjs.org/package/alm
-[travis-image]: https://travis-ci.org/alm-tools/alm.svg?branch=master
-[travis-url]:https://travis-ci.org/alm-tools/alm
-[gitter-image]: https://badges.gitter.im/Join%20Chat.svg
-[gitter-url]: https://gitter.im/alm-tools/alm?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge
